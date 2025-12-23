@@ -1,0 +1,4 @@
+*.log
+__pycache__
+shared_with_docker/doc/*.pdf
+

@@ -1,0 +1,72 @@
+normalization1 = normalization([123.675, 116.28, 103.53], [58.395, 57.12, 57.375])
+model_optimization_flavor(optimization_level=2, compression_level=0, batch_size=8)
+
+quantization_param([conv1], precision_mode=a8_w8)
+
+quantization_param([conv2], precision_mode=a8_w4)
+quantization_param([conv3], precision_mode=a8_w4)
+quantization_param([conv4], precision_mode=a8_w8)
+quantization_param([conv5], precision_mode=a8_w4)
+
+quantization_param([conv6], precision_mode=a8_w4)
+quantization_param([conv7], precision_mode=a8_w4)
+quantization_param([conv8], precision_mode=a8_w8)
+quantization_param([conv9], precision_mode=a8_w4)
+
+quantization_param([conv10], precision_mode=a8_w4)
+quantization_param([conv11], precision_mode=a8_w8)
+quantization_param([conv12], precision_mode=a8_w4)
+
+quantization_param([conv13], precision_mode=a8_w4)
+quantization_param([conv14], precision_mode=a8_w8)
+quantization_param([conv15], precision_mode=a8_w4)
+
+quantization_param([conv16], precision_mode=a8_w4)
+quantization_param([conv17], precision_mode=a8_w4)
+quantization_param([conv18], precision_mode=a8_w8)
+quantization_param([conv19], precision_mode=a8_w4)
+
+quantization_param([conv20], precision_mode=a8_w4)
+quantization_param([conv21], precision_mode=a8_w8)
+quantization_param([conv22], precision_mode=a8_w4)
+
+quantization_param([conv23], precision_mode=a8_w4)
+quantization_param([conv24], precision_mode=a8_w8)
+quantization_param([conv25], precision_mode=a8_w4)
+
+quantization_param([conv26], precision_mode=a8_w4)
+quantization_param([conv27], precision_mode=a8_w8)
+quantization_param([conv28], precision_mode=a8_w4)
+
+quantization_param([conv29], precision_mode=a8_w4)
+quantization_param([conv30], precision_mode=a8_w8)
+quantization_param([conv31], precision_mode=a8_w4)
+
+quantization_param([conv32], precision_mode=a8_w4)
+quantization_param([conv33], precision_mode=a8_w8)
+quantization_param([conv34], precision_mode=a8_w4)
+
+quantization_param([conv35], precision_mode=a8_w4)
+quantization_param([conv36], precision_mode=a8_w8)
+quantization_param([conv37], precision_mode=a8_w4)
+
+quantization_param([conv38], precision_mode=a8_w4)
+quantization_param([conv39], precision_mode=a8_w4)
+quantization_param([conv40], precision_mode=a8_w8)
+quantization_param([conv41], precision_mode=a8_w4)
+
+quantization_param([conv42], precision_mode=a8_w4)
+quantization_param([conv43], precision_mode=a8_w8)
+quantization_param([conv44], precision_mode=a8_w4)
+
+quantization_param([conv45], precision_mode=a8_w4)
+quantization_param([conv46], precision_mode=a8_w8)
+quantization_param([conv47], precision_mode=a8_w4)
+
+quantization_param([conv48], precision_mode=a8_w4)
+quantization_param([conv49], precision_mode=a8_w8)
+quantization_param([conv50], precision_mode=a8_w4)
+
+quantization_param([conv51], precision_mode=a8_w4)
+quantization_param([conv52], precision_mode=a8_w8)
+quantization_param([conv53], precision_mode=a8_w4)
